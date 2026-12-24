@@ -1,0 +1,15 @@
+pypdf
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+rank-bm25
+langgraph
+pydantic
+fastapi
+uvicorn
+mlflow-skinny
+numpy<2
+scipy<1.14
+transformers<4.46

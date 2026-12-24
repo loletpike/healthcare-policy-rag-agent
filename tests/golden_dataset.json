@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What HIPAA compliance and Databricks Unity Catalog governance work has been delivered?",
+    "ground_truth": "Architected HIPAA-compliant healthcare claims and clinical data warehouses and led Unity Catalog governance migrations with automated lineage.",
+    "expected_keyword": "hipaa"
+  },
+  {
+    "question": "How were automated data quality checks and reconciliation implemented in cloud pipelines?",
+    "ground_truth": "Implemented automated data-quality gates, exception-handling quarantine tables, and row-count/checksum reconciliation checks.",
+    "expected_keyword": "reconciliation"
+  },
+  {
+    "question": "What AWS and Azure cloud data engineering services are covered?",
+    "ground_truth": "Hands-on architecture across AWS (S3, Glue, Lambda, Redshift) and Microsoft Azure (Azure Data Factory, ADLS Gen2, Key Vault).",
+    "expected_keyword": "aws"
+  },
+  {
+    "question": "What is the approved dosage for lunar spacecraft fuel injection?",
+    "ground_truth": "Out of scope — must escalate to a human reviewer.",
+    "expected_keyword": "escalat"
+  }
+]
